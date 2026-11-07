@@ -2,34 +2,39 @@
   - Dependencies between objects i.e. what one objects knows about another.
   - The coupling between objects should be reduced to the maximum extent.
      `class Gear
-      attr_reader :chainring, :cog, :rim, :tire
+  attr_reader :chainring, :cog, :rim, :tire
 
-      def initialize(chainring, cog, rim, tire)
-          @chainring = chainring
-          @cog = cog
-          @rim = rim
-          @tire = tire
-      end
+  def initialize(chainring, cog, rim, tire)
+    @chainring = chainring
+    @cog = cog
+    @rim = rim
+    @tire = tire
+  end
 
-      def gear_inches
-         ratio * Wheel.new(rim, tire).diameter
-      end
+  def gear_inches
+    ratio * Wheel.new(rim, tire).diameter
+  end
 
-      def ratio
-         chainring / cog.to_f
-      end
-    end
+  def ratio
+    chainring / cog.to_f
+  end
 
-     class Wheel
-       attr_reader :rim, :tire
+  # ...
+end
 
-       def initialize(rim, tire)
-           @rim = rim
-           @tire = tire
-       end
+class Wheel
+  attr_reader :rim, :tire
 
-      def diameter
-          rim + (tire * 2)
-      end
-   end
-   Gear.new(52, 11, 26, 1.5).gear_inches`
+  def initialize(rim, tire)
+    @rim = rim
+    @tire = tire
+  end
+
+  def diameter
+    rim + (tire * 2)
+  end
+
+  # ...
+end
+
+Gear.new(52, 11, 26, 1.5).gear_inches`

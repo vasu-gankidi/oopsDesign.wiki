@@ -1,7 +1,12 @@
-# Dependencies
-  - Dependencies between objects i.e. what one objects knows about another.
-  - The coupling between objects should be reduced to the maximum extent.
-     `class Gear
+## Dependencies
+
+- Dependencies between objects, i.e., what one object knows about another.
+- The coupling between objects should be reduced to the maximum extent.
+
+### Example
+
+```ruby
+class Gear
   attr_reader :chainring, :cog, :rim, :tire
 
   def initialize(chainring, cog, rim, tire)
@@ -18,8 +23,6 @@
   def ratio
     chainring / cog.to_f
   end
-
-  # ...
 end
 
 class Wheel
@@ -33,8 +36,6 @@ class Wheel
   def diameter
     rim + (tire * 2)
   end
-
-  # ...
 end
 
-Gear.new(52, 11, 26, 1.5).gear_inches`
+Gear.new(52, 11, 26, 1.5).gear_inches

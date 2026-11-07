@@ -1,7 +1,7 @@
 # Dependencies
   - Dependencies between objects i.e. what one objects knows about another.
   - The coupling between objects should be reduced to the maximum extent.
-  - `class Gear
+     `class Gear
       attr_reader :chainring, :cog, :rim, :tire
 
       def initialize(chainring, cog, rim, tire)

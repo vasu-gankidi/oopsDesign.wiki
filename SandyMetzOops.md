@@ -1,7 +1,7 @@
 # Dependencies
   - Dependencies between objects i.e. what one objects knows about another.
   - The coupling between objects should be reduced to the maximum extent.
-  - '''
+  - `
     class Gear
       attr_reader :chainring, :cog, :rim, :tire
 
@@ -34,4 +34,4 @@
       end
    end
    Gear.new(52, 11, 26, 1.5).gear_inches
-   '''
+   `

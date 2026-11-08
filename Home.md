@@ -41,14 +41,14 @@ end
 Gear.new(52, 11, 26, 1.5).gear_inches
 ```
 
-##Reducing the dependencies, between classes.
+## Reducing the dependencies, between classes.
 - by passing the object instead of creating inside class.
 - i.e. one object should know much less about implemenation of another object behavior.
 - Gear doesn't know how and what are required to calculate diameter of the object, that is passed to Gear.
 - it just knows the behavior i.e. calculate diameter. that's it. 
 - Below is Dependency Injection (DI) - Gear only needs to know that injected object responds to diameter.
 
-#Example
+## Example
 
 ```ruby
 class Gear

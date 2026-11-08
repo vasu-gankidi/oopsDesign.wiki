@@ -38,7 +38,8 @@ class Wheel
   end
 end
 
-Gear.new(52, 11, 26, 1.5).gear_inches```
+Gear.new(52, 11, 26, 1.5).gear_inches
+```
 
 ##Reducing the dependencies, between classes.
 - by passing the object instead of creating inside class.
@@ -49,7 +50,7 @@ Gear.new(52, 11, 26, 1.5).gear_inches```
 
 #Example
 
-```
+```ruby
 class Gear
   attr_reader :chainring, :cog, :Wheel
 
